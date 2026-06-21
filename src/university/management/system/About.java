@@ -6,7 +6,7 @@ import java.awt.*;
 public class About extends JFrame {
     About(){
 
-        ImageIcon i1 = new ImageIcon(ClassLoader.getSystemResource("icon/about.png"));
+        ImageIcon i1 = new ImageIcon(ClassLoader.getSystemResource("icon/university.png"));
         Image i2 = i1.getImage().getScaledInstance(300,200,Image.SCALE_DEFAULT);
         ImageIcon i3 = new ImageIcon(i2);
         JLabel img = new JLabel(i3);

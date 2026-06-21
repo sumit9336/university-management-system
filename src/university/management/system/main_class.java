@@ -7,7 +7,7 @@ import java.awt.event.ActionListener;
 
 public class main_class extends JFrame implements ActionListener {
     main_class(){
-        ImageIcon i1 = new ImageIcon(ClassLoader.getSystemResource("icon/third.jpg"));
+        ImageIcon i1 = new ImageIcon(ClassLoader.getSystemResource("icon/university.png"));
         Image i2 = i1.getImage().getScaledInstance(1540,750, Image.SCALE_DEFAULT);
         ImageIcon i3 = new ImageIcon(i2);
         JLabel img = new JLabel(i3);
